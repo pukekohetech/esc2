@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#293548"/>
+<rect y="620" width="1600" height="280" fill="#5f4b3c"/>
+<rect x="0" y="0" width="1600" height="80" fill="#1b2433"/>
+<rect x="1120" y="230" width="220" height="160" rx="12" fill="#64503b" stroke="#ceb48d" stroke-width="12"/>
+<text x="1230" y="320" fill="#f8e7c1" text-anchor="middle" font-size="56" font-family="Arial">PAINTING</text>
+<rect x="980" y="640" width="320" height="120" rx="12" fill="#3f2f21"/>
+</svg>

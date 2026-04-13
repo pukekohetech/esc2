@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escape Room Player</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app loading">
+    <header class="topbar">
+      <div>
+        <h1 id="game-title">Escape Room</h1>
+        <div class="subline"><span id="room-title">Room</span> · <span id="view-label">North</span></div>
+      </div>
+      <div class="status-wrap">Status: <span id="status-label">Loading</span></div>
+    </header>
+
+    <div class="panel-hit left" id="panel-left-hit"></div>
+    <div class="panel-hit right" id="panel-right-hit"></div>
+
+    <aside id="left-panel" class="side-panel left-panel">
+      <button class="panel-close" data-close="left-panel">×</button>
+      <h2>Inventory</h2>
+      <div id="inventory-list" class="chip-list empty">No items yet.</div>
+      <h2>Clues</h2>
+      <div id="clue-list" class="card-list empty">No clues discovered.</div>
+    </aside>
+
+    <aside id="right-panel" class="side-panel right-panel">
+      <button class="panel-close" data-close="right-panel">×</button>
+      <h2>Puzzle / Interaction</h2>
+      <div id="puzzle-panel" class="puzzle-panel empty">Select something interactive.</div>
+    </aside>
+
+    <main class="viewer-shell">
+      <button id="look-left" class="look-btn left" aria-label="Look left">‹</button>
+      <section class="viewer">
+        <img id="wall-image" class="wall-image" alt="Current wall" />
+        <div id="object-layer" class="object-layer"></div>
+      </section>
+      <button id="look-right" class="look-btn right" aria-label="Look right">›</button>
+    </main>
+
+    <div id="message" class="message hidden"></div>
+  </div>
+
+  <footer class="footer-links">
+    <a href="editor.html">Open Room Maker</a>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>

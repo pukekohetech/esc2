@@ -1,0 +1,9 @@
+{
+  "title": "Escape Room Demo",
+  "startRoom": "room-01",
+  "startMessage": "Find the brass key on the east wall, then use it on the locked door.",
+  "rooms": [
+    "content/rooms/room-01/room.json",
+    "content/rooms/room-02/room.json"
+  ]
+}

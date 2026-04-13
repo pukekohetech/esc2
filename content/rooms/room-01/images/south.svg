@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#324355"/>
+<rect y="620" width="1600" height="280" fill="#6b503d"/>
+<rect x="640" y="180" width="320" height="220" rx="14" fill="#7f8b94" stroke="#c9d3da" stroke-width="12"/>
+<text x="800" y="305" fill="#17212a" text-anchor="middle" font-size="54" font-family="Arial">WINDOW</text>
+</svg>

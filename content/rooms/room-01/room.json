@@ -1,0 +1,122 @@
+{
+  "id": "room-01",
+  "name": "Foyer",
+  "views": {
+    "north": {
+      "backgroundName": "north.svg",
+      "objects": [
+        {
+          "id": "note-1",
+          "label": "Letter",
+          "type": "item",
+          "collectible": true,
+          "assetName": "note.svg",
+          "x": 66,
+          "y": 70,
+          "width": 12,
+          "height": 12,
+          "puzzleId": "",
+          "requiresItem": "",
+          "targetRoom": "",
+          "targetViewId": "",
+          "meta": {
+            "kind": "note",
+            "state": { "locked": false, "open": false },
+            "stateAssets": { "closedAssetName": "", "openAssetName": "" },
+            "unlockWith": "",
+            "containsItem": "",
+            "noteTitle": "Letter",
+            "noteText": "The west door opens with the brass key."
+          }
+        }
+      ]
+    },
+    "east": {
+      "backgroundName": "east.svg",
+      "objects": [
+        {
+          "id": "key-1",
+          "label": "Brass Key",
+          "type": "item",
+          "collectible": true,
+          "assetName": "key.svg",
+          "x": 60,
+          "y": 78,
+          "width": 10,
+          "height": 10,
+          "puzzleId": "",
+          "requiresItem": "",
+          "targetRoom": "",
+          "targetViewId": "",
+          "meta": {
+            "kind": "key",
+            "state": { "locked": false, "open": false },
+            "stateAssets": { "closedAssetName": "", "openAssetName": "" },
+            "unlockWith": "",
+            "containsItem": "",
+            "noteTitle": "",
+            "noteText": ""
+          }
+        }
+      ]
+    },
+    "south": {
+      "backgroundName": "south.svg",
+      "objects": [
+        {
+          "id": "chest-1",
+          "label": "Chest",
+          "type": "object",
+          "collectible": false,
+          "assetName": "chest-closed.svg",
+          "x": 52,
+          "y": 74,
+          "width": 20,
+          "height": 18,
+          "puzzleId": "",
+          "requiresItem": "key-1",
+          "targetRoom": "",
+          "targetViewId": "",
+          "meta": {
+            "kind": "chest",
+            "state": { "locked": true, "open": false },
+            "stateAssets": { "closedAssetName": "chest-closed.svg", "openAssetName": "chest-open.svg" },
+            "unlockWith": "key-1",
+            "containsItem": "",
+            "noteTitle": "",
+            "noteText": ""
+          }
+        }
+      ]
+    },
+    "west": {
+      "backgroundName": "west.svg",
+      "objects": [
+        {
+          "id": "door-1",
+          "label": "West Door",
+          "type": "transition",
+          "collectible": false,
+          "assetName": "door-closed.svg",
+          "x": 50,
+          "y": 52,
+          "width": 22,
+          "height": 42,
+          "puzzleId": "",
+          "requiresItem": "key-1",
+          "targetRoom": "room-02",
+          "targetViewId": "east",
+          "meta": {
+            "kind": "door",
+            "state": { "locked": true, "open": false },
+            "stateAssets": { "closedAssetName": "door-closed.svg", "openAssetName": "door-open.svg" },
+            "unlockWith": "key-1",
+            "containsItem": "",
+            "noteTitle": "",
+            "noteText": ""
+          }
+        }
+      ]
+    }
+  }
+}

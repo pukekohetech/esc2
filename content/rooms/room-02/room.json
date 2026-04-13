@@ -1,0 +1,47 @@
+{
+  "id": "room-02",
+  "name": "Study",
+  "views": {
+    "north": {
+      "backgroundName": "north.svg",
+      "objects": []
+    },
+    "east": {
+      "backgroundName": "east.svg",
+      "objects": [
+        {
+          "id": "door-back",
+          "label": "Back Door",
+          "type": "transition",
+          "collectible": false,
+          "assetName": "door-open.svg",
+          "x": 52,
+          "y": 52,
+          "width": 22,
+          "height": 42,
+          "puzzleId": "",
+          "requiresItem": "",
+          "targetRoom": "room-01",
+          "targetViewId": "west",
+          "meta": {
+            "kind": "door",
+            "state": { "locked": false, "open": true },
+            "stateAssets": { "closedAssetName": "door-closed.svg", "openAssetName": "door-open.svg" },
+            "unlockWith": "",
+            "containsItem": "",
+            "noteTitle": "",
+            "noteText": ""
+          }
+        }
+      ]
+    },
+    "south": {
+      "backgroundName": "south.svg",
+      "objects": []
+    },
+    "west": {
+      "backgroundName": "west.svg",
+      "objects": []
+    }
+  }
+}
